@@ -1,0 +1,135 @@
+Problema: No puedo acceder a mi cuenta institucional
+Categoría: Acceso
+Solución: Utilizar recuperación de contraseña desde el portal institucional.
+
+Problema: Mi contraseña no funciona
+Categoría: Acceso
+Solución: Verificar mayúsculas/minúsculas o restablecer contraseña.
+
+Problema: Cuenta bloqueada después de varios intentos
+Categoría: Acceso
+Solución: Esperar desbloqueo automático o contactar soporte TI.
+
+Problema: No puedo iniciar sesión en correo institucional
+Categoría: Acceso
+Solución: Verificar credenciales o usar webmail.
+
+Problema: No puedo acceder a Moodle
+Categoría: Plataforma educativa
+Solución: Limpiar caché o usar navegador actualizado.
+
+Problema: Moodle carga lento
+Categoría: Plataforma educativa
+Solución: Verificar conexión o cambiar de red.
+
+Problema: No puedo subir tareas
+Categoría: Plataforma educativa
+Solución: Revisar tamaño y formato del archivo.
+
+Problema: Error al rendir prueba online
+Categoría: Plataforma educativa
+Solución: Verificar conexión y estabilidad del sistema.
+
+Problema: No tengo conexión a internet
+Categoría: Conectividad
+Solución: Revisar router o red WiFi.
+
+Problema: Internet lento en campus
+Categoría: Conectividad
+Solución: Cambiar red o esperar menor congestión.
+
+Problema: No conecta WiFi institucional
+Categoría: Conectividad
+Solución: Olvidar red y reconectar.
+
+Problema: VPN no funciona
+Categoría: Conectividad
+Solución: Reconfigurar cliente VPN.
+
+Problema: No puedo acceder a sistema académico
+Categoría: Sistema académico
+Solución: Verificar estado del sistema.
+
+Problema: Notas no aparecen
+Categoría: Sistema académico
+Solución: Esperar actualización o consultar docente.
+
+Problema: No puedo inscribir asignaturas
+Categoría: Sistema académico
+Solución: Revisar requisitos y cupos disponibles.
+
+Problema: Error al instalar software
+Categoría: Software
+Solución: Ejecutar como administrador.
+
+Problema: Software no abre
+Categoría: Software
+Solución: Reinstalar aplicación.
+
+Problema: Computador lento
+Categoría: Hardware
+Solución: Cerrar aplicaciones en segundo plano.
+
+Problema: Impresora no responde
+Categoría: Hardware
+Solución: Revisar conexión y drivers.
+
+Problema: USB no funciona
+Categoría: Hardware
+Solución: Probar en otro puerto o equipo.
+
+Problema: No puedo acceder a biblioteca digital
+Categoría: Plataforma educativa
+Solución: Usar VPN institucional.
+
+Problema: Error desconocido en sistema
+Categoría: General
+Solución: Reiniciar sistema.
+
+Problema: Plataforma caída
+Categoría: General
+Solución: Esperar restablecimiento del servicio.
+
+Problema: No funciona cámara en clases online
+Categoría: Plataforma educativa
+Solución: Verificar permisos del navegador.
+
+Problema: No funciona micrófono
+Categoría: Plataforma educativa
+Solución: Revisar configuración de audio.
+
+Problema: No llegan correos institucionales
+Categoría: Acceso
+Solución: Revisar spam o configuración.
+
+Problema: Error al descargar archivos
+Categoría: Plataforma educativa
+Solución: Verificar conexión o navegador.
+
+Problema: Sistema se cierra solo
+Categoría: Software
+Solución: Reinstalar o actualizar software.
+
+Problema: No puedo actualizar sistema
+Categoría: Software
+Solución: Reiniciar equipo y aplicar actualizaciones.
+
+Problema: Problemas con autenticación multifactor
+Categoría: Acceso
+Solución: Verificar dispositivo o código.
+
+Problema: Token de seguridad inválido
+Categoría: Seguridad
+Solución: Generar nuevo token.
+
+Problema: Cuenta suspendida
+Categoría: Seguridad
+Solución: Contactar soporte TI.
+
+Problema: Error en servidor
+Categoría: General
+Solución: Esperar mantenimiento.
+
+Problema: Plataforma no compatible
+Categoría: Software
+Solución: Usar navegador recomendado.
