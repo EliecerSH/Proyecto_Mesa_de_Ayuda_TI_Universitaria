@@ -135,6 +135,9 @@ venv\Scripts\activate           # Windows
 
 # 3. Instalar dependencias
 pip install -r requirements.txt
+pip install streamlit
+pip install -U langchain-chroma
+pip install matplotlib
 
 # 4. Configurar variables de entorno
 cp .env.example .env
@@ -191,6 +194,18 @@ curl http://127.0.0.1:8000/session/user-001
 curl -X POST http://127.0.0.1:8000/knowledge \
   -H "Content-Type: application/json" \
   -d '{"texts": ["Nuevo procedimiento: para resetear token MFA contactar a soporte@universidad.cl"]}'
+```
+
+### comando de estadisticas de api
+```bash
+     -Generar datos de prueba (esto es obligatorio antes de ver cualquier gráfico)
+     python(o py) run_observability_tests.py
+
+     -Ver el dashboard interactivo
+     python(o py) -m streamlit run dashboard_streamlit.py
+
+     -Generar las imágenes estáticas (las que están en el Word)
+     python(o py) generar_graficos_informe.py
 ```
 
 ---
